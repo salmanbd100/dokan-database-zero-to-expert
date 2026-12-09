@@ -1,0 +1,17 @@
+CREATE INDEX
+                                               QUERY PLAN                                               
+--------------------------------------------------------------------------------------------------------
+ Bitmap Heap Scan on orders (actual time=0.492..2.450 rows=2287.00 loops=1)
+   Recheck Cond: ((created_at < (now() - '600 days'::interval)) AND (status = 'pending'::order_status))
+   Heap Blocks: exact=1369
+   Buffers: shared hit=1369 read=8
+   ->  Bitmap Index Scan on orders_pending_idx (actual time=0.362..0.363 rows=2287.00 loops=1)
+         Index Cond: (created_at < (now() - '600 days'::interval))
+         Index Searches: 1
+         Buffers: shared read=8
+ Planning:
+   Buffers: shared hit=91 read=1
+ Planning Time: 0.359 ms
+ Execution Time: 2.543 ms
+(12 rows)
+

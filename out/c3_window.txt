@@ -1,0 +1,8 @@
+ category_id |         name         | sold | rnk 
+-------------+----------------------+------+-----
+           5 | Rokomari Phone #1605 |  731 |   1
+           5 | Pran Phone #486      |  725 |   2
+           6 | Walton Laptop #968   |  769 |   1
+           6 | Apex Laptop #330     |  762 |   2
+(4 rows)
+

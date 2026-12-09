@@ -1,0 +1,8 @@
+  table_name  |  fk_column  
+--------------+-------------
+ categories   | parent_id
+ products     | category_id
+ product_tags | tag_id
+ reviews      | product_id
+(4 rows)
+

@@ -1,0 +1,2 @@
+ERROR:  new row for relation "products" violates check constraint "products_stock_check"
+DETAIL:  Failing row contains (1, SKU-00001, Symphony Phone #1, 5, 13920.33, -344, {"color": "white", "origin": "CN", "warranty_months": 6}, t, 2026-03-12 02:38:50.557766+06, 2026-12-07 22:27:12.64424+06).

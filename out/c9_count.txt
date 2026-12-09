@@ -1,0 +1,12 @@
+                                              QUERY PLAN                                               
+-------------------------------------------------------------------------------------------------------
+ Finalize Aggregate (actual time=24.434..25.025 rows=1.00 loops=1)
+   ->  Gather (actual time=23.222..25.008 rows=3.00 loops=1)
+         Workers Planned: 2
+         Workers Launched: 2
+         ->  Partial Aggregate (actual time=19.099..19.100 rows=1.00 loops=3)
+               ->  Parallel Seq Scan on order_items (actual time=0.007..12.033 rows=166590.33 loops=3)
+ Planning Time: 0.347 ms
+ Execution Time: 25.088 ms
+(8 rows)
+

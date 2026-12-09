@@ -1,0 +1,10 @@
+            index            |  size   
+-----------------------------+---------
+ order_items_pkey            | 15 MB
+ order_items_product_cov_idx | 15 MB
+ orders_public_id_key        | 12 MB
+ orders_pkey                 | 8792 kB
+ orders_user_created_idx     | 6184 kB
+ orders_pending_idx          | 384 kB
+(6 rows)
+

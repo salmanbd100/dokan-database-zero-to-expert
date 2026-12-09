@@ -1,0 +1,2 @@
+ERROR:  null value in column "price" of relation "products" violates not-null constraint
+DETAIL:  Failing row contains (2001, SKU-X, No price, 5, null, 0, {}, t, 2026-12-07 22:27:35.900493+06, 2026-12-07 22:27:35.900493+06).

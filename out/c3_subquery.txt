@@ -1,0 +1,9 @@
+  id  |         name          |  price   
+------+-----------------------+----------
+ 1710 | Pran Headphone #1710  | 20094.71
+  123 | Aarong Kurti #123     | 20056.23
+ 1928 | Walton Laptop #1928   | 20054.06
+ 1642 | Apex Kurti #1642      | 20043.46
+  508 | Yellow Headphone #508 | 20033.57
+(5 rows)
+

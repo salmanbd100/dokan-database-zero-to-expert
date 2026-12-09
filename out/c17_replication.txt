@@ -1,0 +1,21 @@
+-- প্রাইমারিতে (port 5440)
+CREATE TABLE
+INSERT 0 1
+-- রেপ্লিকাতে (port 5441)
+ id |      body       
+----+-----------------
+  1 | primary-তে লেখা
+(1 row)
+
+ pg_is_in_recovery 
+-------------------
+ t
+(1 row)
+
+ERROR:  cannot execute INSERT in a read-only transaction
+-- প্রাইমারিতে রেপ্লিকেশন স্ট্যাটাস
+ client_addr |   state   | sync_state |   replay_lag   
+-------------+-----------+------------+----------------
+ 127.0.0.1   | streaming | async      | 00:00:00.02501
+(1 row)
+

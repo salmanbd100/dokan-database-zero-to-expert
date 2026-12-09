@@ -1,0 +1,8 @@
+   table_name   |  total  | table_only 
+----------------+---------+------------
+ order_items    | 59 MB   | 29 MB
+ orders         | 58 MB   | 31 MB
+ events_2026_11 | 12 MB   | 8032 kB
+ reviews        | 4848 kB | 3200 kB
+(4 rows)
+

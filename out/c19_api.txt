@@ -1,0 +1,16 @@
+$ curl -s "localhost:3000/products?limit=2&after=10"
+{"items":[{"id":"11","name":"Aarong Laptop #11","price":"16376.04","stock":3},{"id":"12","name":"Yellow Laptop #12","price":"19868.07","stock":50}],"next":"12"}
+$ curl -si localhost:3000/products/11 | grep -E "x-cache|stock"
+x-cache: MISS
+"stock":3
+$ curl -si localhost:3000/products/11 | grep x-cache
+x-cache: HIT
+$ curl -s -X POST localhost:3000/orders -H 'content-type: application/json' \
+    -d '{"userId":42,"items":[{"productId":12,"qty":2},{"productId":11,"qty":1}]}'
+{"orderId":"01a2515b-4b5b-7b9b-82a3-d3258ccf4a9d","total":"56112.18"}
+$ curl -s -X POST localhost:3000/orders ... '{"userId":42,"items":[{"productId":11,"qty":5}]}'
+{"error":"স্টক নেই: product 11"}
+$ curl -s -X POST localhost:3000/orders ... '{"userId":999999,"items":[{"productId":12,"qty":1}]}'
+{"error":"user বা product পাওয়া যায়নি"}
+$ curl -s localhost:3000/products/11 | grep -o stock...
+"stock":2

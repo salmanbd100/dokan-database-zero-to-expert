@@ -1,0 +1,4 @@
+ pid | state | wait_event_type | query 
+-----+-------+-----------------+-------
+(0 rows)
+

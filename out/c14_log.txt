@@ -1,0 +1,4 @@
+prisma:query SELECT "public"."orders"."id", "public"."orders"."user_id", "public"."orders"."status"::text, "public"."orders"."total", "public"."orders"."created_at" FROM "public"."orders" WHERE 1=1 ORDER BY "public"."orders"."id" ASC LIMIT $1 OFFSET $2
+prisma:query SELECT "public"."users"."id", "public"."users"."full_name" FROM "public"."users" WHERE "public"."users"."id" IN ($1) OFFSET $2
+prisma:query SELECT "public"."order_items"."order_id", "public"."order_items"."product_id", "public"."order_items"."quantity", "public"."order_items"."unit_price" FROM "public"."order_items" WHERE "public"."order_items"."order_id" IN ($1) OFFSET $2
+1 orders

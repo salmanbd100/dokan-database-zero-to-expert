@@ -1,0 +1,2 @@
+ERROR:  update or delete on table "users" violates foreign key constraint "orders_user_id_fkey" on table "orders"
+DETAIL:  Key (id)=(42) is still referenced from table "orders".

@@ -1,0 +1,18 @@
+CREATE ROLE
+GRANT
+GRANT
+ALTER TABLE
+CREATE POLICY
+SET
+SET
+ my_orders | min | max 
+-----------+-----+-----
+        16 |  42 |  42
+(1 row)
+
+RESET
+ all_orders 
+------------
+     200000
+(1 row)
+

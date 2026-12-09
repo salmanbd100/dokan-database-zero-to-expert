@@ -1,0 +1,17 @@
+CREATE INDEX
+VACUUM
+                                                      QUERY PLAN                                                       
+-----------------------------------------------------------------------------------------------------------------------
+ Aggregate (actual time=1.241..1.242 rows=1.00 loops=1)
+   Buffers: shared hit=4 read=4
+   ->  Index Only Scan using order_items_product_cov_idx on order_items (actual time=1.194..1.220 rows=285.00 loops=1)
+         Index Cond: (product_id = 77)
+         Heap Fetches: 0
+         Index Searches: 1
+         Buffers: shared hit=4 read=4
+ Planning:
+   Buffers: shared hit=32
+ Planning Time: 0.280 ms
+ Execution Time: 1.277 ms
+(11 rows)
+

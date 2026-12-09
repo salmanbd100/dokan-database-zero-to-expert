@@ -1,0 +1,10 @@
+                                             QUERY PLAN                                              
+-----------------------------------------------------------------------------------------------------
+ Limit (actual time=0.047..0.144 rows=20.00 loops=1)
+   ->  Index Scan Backward using orders_pkey on orders (actual time=0.045..0.141 rows=20.00 loops=1)
+         Index Cond: (id < 50001)
+         Index Searches: 1
+ Planning Time: 0.434 ms
+ Execution Time: 0.168 ms
+(6 rows)
+

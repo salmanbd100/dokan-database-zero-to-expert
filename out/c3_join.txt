@@ -1,0 +1,9 @@
+   id   |   full_name    |  status   |   total   
+--------+----------------+-----------+-----------
+ 109031 | Nusrat Khan    | paid      | 276744.34
+  71831 | Arif Rahman    | delivered | 275603.00
+  45519 | Farhana Sarkar | delivered | 265559.59
+  64383 | Tanvir Islam   | shipped   | 254382.79
+ 189955 | Sadia Akter    | paid      | 253831.78
+(5 rows)
+

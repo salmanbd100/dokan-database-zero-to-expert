@@ -1,0 +1,12 @@
+inserted: { id: 1, email: 'rahim@example.com' }
+order: 1 31998.00 pending
+join: [
+  {
+    orderId: 1,
+    customer: 'Rahim Ahmed',
+    product: 'Walton Phone',
+    qty: 2
+  }
+]
+nested: [{"fullName":"Rahim Ahmed","orders":[{"id":1,"total":"31998","items":[{"quantity":2}]}]}]
+duplicate insert returned 0 rows

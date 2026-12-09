@@ -1,0 +1,9 @@
+CREATE INDEX
+                                  QUERY PLAN                                   
+-------------------------------------------------------------------------------
+ Bitmap Heap Scan on products
+   Recheck Cond: (attributes @> '{"color": "red", "origin": "BD"}'::jsonb)
+   ->  Bitmap Index Scan on products_attr_gin
+         Index Cond: (attributes @> '{"color": "red", "origin": "BD"}'::jsonb)
+(4 rows)
+

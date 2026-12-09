@@ -1,0 +1,3 @@
+Timing is on.
+REFRESH MATERIALIZED VIEW
+Time: 37.107 ms

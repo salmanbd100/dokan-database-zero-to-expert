@@ -1,0 +1,7 @@
+ALTER TABLE
+DROP TABLE
+ remaining 
+-----------
+    159032
+(1 row)
+

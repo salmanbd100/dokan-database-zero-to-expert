@@ -1,0 +1,9 @@
+SELECT 2000
+CREATE INDEX
+ product_id | review_count | avg_rating 
+------------+--------------+------------
+       1447 |           28 |       3.29
+       1284 |           28 |       2.93
+        594 |           27 |       3.33
+(3 rows)
+

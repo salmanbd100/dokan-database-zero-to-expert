@@ -1,0 +1,9 @@
+                                                QUERY PLAN                                                
+----------------------------------------------------------------------------------------------------------
+ Limit (actual time=93.515..93.527 rows=20.00 loops=1)
+   ->  Index Scan Backward using orders_pkey on orders (actual time=0.034..89.638 rows=150020.00 loops=1)
+         Index Searches: 1
+ Planning Time: 0.400 ms
+ Execution Time: 93.581 ms
+(5 rows)
+

@@ -1,0 +1,8 @@
+READ COMMITTED
+  rahim: ছুটি নিল
+  karim: ছুটি নিল
+  অন-কলে আছে: 0 জন
+SERIALIZABLE
+  karim: 40001 could not serialize access due to read/write dependencies among transactions
+  rahim: ছুটি নিল
+  অন-কলে আছে: 1 জন

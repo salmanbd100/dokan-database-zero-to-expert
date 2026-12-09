@@ -1,0 +1,7 @@
+find: [ { sku: 'PANJ-01', price: 3200 }, { sku: 'PANJ-02', price: 5400 } ]
+update: { matched: 1, modified: 1 }
+index: category_1_price_-1
+aggregate: [
+  { _id: 'Men', items: 2, totalPrice: 0 },
+  { _id: 'Phones', items: 1, totalPrice: 0 }
+]

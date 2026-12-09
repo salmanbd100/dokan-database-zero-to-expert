@@ -1,0 +1,4 @@
+$ pg_basebackup -h localhost -p 5440 -U postgres -D /home/pg/r16 -R -P
+waiting for checkpoint
+23134/23134 kB (100%), 0/1 tablespace
+23134/23134 kB (100%), 1/1 tablespace

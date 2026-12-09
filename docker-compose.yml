@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:18
+    environment:
+      POSTGRES_PASSWORD: dev
+      POSTGRES_DB: dokan
+    ports: ["5432:5432"]
+    volumes: ["pgdata:/var/lib/postgresql"]
+  redis:
+    image: redis:8
+    ports: ["6379:6379"]
+  mongo:
+    image: mongo:8
+    ports: ["27017:27017"]
+volumes:
+  pgdata:

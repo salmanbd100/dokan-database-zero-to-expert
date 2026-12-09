@@ -1,0 +1,8 @@
+ calls | avg_ms |                          query                          
+-------+--------+---------------------------------------------------------
+   300 |  0.010 | SELECT full_name FROM users WHERE id = $1
+     6 |  0.269 | SELECT id, user_id FROM orders ORDER BY id DESC LIMIT $
+     3 |  0.362 | SELECT id, full_name FROM users WHERE id = ANY($1)
+     3 |  0.922 | SELECT o.id, u.full_name FROM orders o JOIN users u ON 
+(4 rows)
+

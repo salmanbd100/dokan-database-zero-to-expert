@@ -1,0 +1,18 @@
+                                               QUERY PLAN                                                
+---------------------------------------------------------------------------------------------------------
+ Aggregate (actual time=9.132..9.134 rows=1.00 loops=1)
+   Buffers: shared hit=248 read=766
+   ->  Bitmap Heap Scan on orders (actual time=8.234..9.109 rows=248.00 loops=1)
+         Recheck Cond: (created_at > (now() - '1 day'::interval))
+         Heap Blocks: exact=236
+         Buffers: shared hit=248 read=766
+         ->  Bitmap Index Scan on orders_user_created_idx (actual time=8.175..8.175 rows=248.00 loops=1)
+               Index Cond: (created_at > (now() - '1 day'::interval))
+               Index Searches: 1
+               Buffers: shared hit=12 read=766
+ Planning:
+   Buffers: shared hit=110
+ Planning Time: 0.476 ms
+ Execution Time: 9.181 ms
+(14 rows)
+

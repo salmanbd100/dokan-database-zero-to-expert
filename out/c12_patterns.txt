@@ -1,0 +1,4 @@
+rate limit: true true true true true false false
+top: [ 'Walton Phone', '7', 'Aarong Panjabi', '5' ]
+session: { userId: '42', role: 'customer' }
+lock: { worker1: 'OK', worker2: null }

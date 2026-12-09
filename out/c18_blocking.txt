@@ -1,0 +1,6 @@
+ pid  | blocked_by | state  |  wait   |                 query                  
+------+------------+--------+---------+----------------------------------------
+ 3191 | {}         | active | Timeout | BEGIN; UPDATE products SET stock = sto
+ 3195 | {3191}     | active | Lock    | UPDATE products SET price = price WHER
+(2 rows)
+

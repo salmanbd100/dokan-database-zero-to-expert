@@ -1,0 +1,13 @@
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+INSERT 0 300000
+ANALYZE
+   partition    | count  
+----------------+--------
+ events_2026_10 | 140968
+ events_2026_11 | 136421
+ events_2026_12 |  22611
+(3 rows)
+

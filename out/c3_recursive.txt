@@ -1,0 +1,16 @@
+ depth |                  path                  
+-------+----------------------------------------
+     1 | Books
+     2 | Books > Programming
+     1 | Electronics
+     2 | Electronics > Accessories
+     3 | Electronics > Accessories > Chargers
+     3 | Electronics > Accessories > Headphones
+     2 | Electronics > Laptops
+     2 | Electronics > Phones
+     1 | Fashion
+     2 | Fashion > Men
+     2 | Fashion > Women
+     1 | Groceries
+(12 rows)
+

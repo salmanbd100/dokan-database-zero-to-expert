@@ -1,0 +1,2 @@
+ERROR:  duplicate key value violates unique constraint "users_email_lower_uq"
+DETAIL:  Key (lower(email))=(user7@example.com) already exists.

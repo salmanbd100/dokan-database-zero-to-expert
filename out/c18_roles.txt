@@ -1,0 +1,13 @@
+CREATE ROLE
+GRANT
+GRANT
+GRANT
+CREATE ROLE
+SET
+ count 
+-------
+  2000
+(1 row)
+
+ERROR:  permission denied for table products
+RESET

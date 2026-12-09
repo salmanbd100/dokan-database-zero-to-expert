@@ -1,0 +1,7 @@
+Timing is on.
+ALTER TABLE
+Time: 2.961 ms
+ALTER TABLE
+Time: 0.828 ms
+DROP INDEX
+Time: 0.817 ms

@@ -1,0 +1,3 @@
+ERROR:  invalid input value for enum order_status: "refunded"
+LINE 1: UPDATE orders SET status = 'refunded' WHERE id = 1;
+                                   ^

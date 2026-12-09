@@ -1,0 +1,9 @@
+ color | count 
+-------+-------
+ red   |   134
+ black |   133
+ blue  |   133
+ white |   133
+ green |   133
+(5 rows)
+

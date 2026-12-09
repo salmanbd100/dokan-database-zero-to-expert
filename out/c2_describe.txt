@@ -1,0 +1,26 @@
+                                   Table "public.products"
+   Column    |           Type           | Collation | Nullable |           Default            
+-------------+--------------------------+-----------+----------+------------------------------
+ id          | bigint                   |           | not null | generated always as identity
+ sku         | text                     |           | not null | 
+ name        | text                     |           | not null | 
+ category_id | integer                  |           | not null | 
+ price       | numeric(10,2)            |           | not null | 
+ stock       | integer                  |           | not null | 0
+ attributes  | jsonb                    |           | not null | '{}'::jsonb
+ is_active   | boolean                  |           | not null | true
+ created_at  | timestamp with time zone |           | not null | now()
+ updated_at  | timestamp with time zone |           | not null | now()
+Indexes:
+    "products_pkey" PRIMARY KEY, btree (id)
+    "products_sku_key" UNIQUE CONSTRAINT, btree (sku)
+Check constraints:
+    "products_price_check" CHECK (price >= 0::numeric)
+    "products_stock_check" CHECK (stock >= 0)
+Foreign-key constraints:
+    "products_category_id_fkey" FOREIGN KEY (category_id) REFERENCES categories(id)
+Referenced by:
+    TABLE "order_items" CONSTRAINT "order_items_product_id_fkey" FOREIGN KEY (product_id) REFERENCES products(id)
+    TABLE "product_tags" CONSTRAINT "product_tags_product_id_fkey" FOREIGN KEY (product_id) REFERENCES products(id) ON DELETE CASCADE
+    TABLE "reviews" CONSTRAINT "reviews_product_id_fkey" FOREIGN KEY (product_id) REFERENCES products(id) ON DELETE CASCADE
+

@@ -1,0 +1,8 @@
+CREATE EXTENSION
+CREATE INDEX
+                QUERY PLAN                 
+-------------------------------------------
+ Seq Scan on products
+   Filter: (name ~~* '%laptop #19%'::text)
+(2 rows)
+

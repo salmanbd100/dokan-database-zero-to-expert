@@ -1,0 +1,9 @@
+  id  |    sku    |         name         |  price  | stock 
+------+-----------+----------------------+---------+-------
+ 1685 | SKU-01685 | Rokomari Phone #1685 | 4968.17 |    77
+  487 | SKU-00487 | Xiaomi Phone #487    | 4928.38 |   155
+ 1040 | SKU-01040 | Walton Phone #1040   | 4872.46 |    88
+  641 | SKU-00641 | Symphony Phone #641  | 4809.08 |    39
+ 1841 | SKU-01841 | Symphony Phone #1841 | 4358.35 |    91
+(5 rows)
+

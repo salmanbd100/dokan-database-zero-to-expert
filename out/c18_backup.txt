@@ -1,0 +1,24 @@
+$ pg_dump -Fc -d shop -f shop.dump
+$ ls -lh shop.dump
+290K shop.dump
+$ dropdb shop        # দুর্ঘটনা! পুরো ডাটাবেজ মুছে গেল
+$ createdb shop && pg_restore -d shop --jobs=4 shop.dump
+$ psql -d shop -c 'SELECT count(*) FROM products'
+ count 
+-------
+ 50000
+(1 row)
+
+$ pg_restore --list shop.dump | head -12
+;
+; Archive created at 2026-12-07 22:33:34 +06
+;     dbname: shop
+;     TOC Entries: 7
+;     Compression: gzip
+;     Dump Version: 1.15-0
+;     Format: CUSTOM
+;     Integer: 4 bytes
+;     Offset: 8 bytes
+;     Dumped from database version: 16.15 (Ubuntu 16.15-0ubuntu0.24.04.1)
+;     Dumped by pg_dump version: 16.15 (Ubuntu 16.15-0ubuntu0.24.04.1)
+;

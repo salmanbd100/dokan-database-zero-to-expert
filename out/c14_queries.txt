@@ -1,0 +1,9 @@
+users: [
+  { id: 1n, fullName: 'Rahim Ahmed', _count: { orders: 0 } },
+  { id: 2n, fullName: 'Nusrat Islam', _count: { orders: 0 } }
+]
+order: { id: 1n, total: '31998', items: 1 }
+ব্যর্থ: স্টক নেই: P-2
+stats: { count: 1, sum: '31998' }
+Prisma error: P2002 Unique constraint failed on the constraint: `users_email_key`
+raw: [ 'Walton Phone 15999' ]

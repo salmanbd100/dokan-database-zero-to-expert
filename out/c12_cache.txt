@@ -1,0 +1,4 @@
+db    10.36 ms Xiaomi Phone #7 14284.17
+cache 0.31 ms Xiaomi Phone #7 14284.17
+TTL বাকি: 60 সেকেন্ড
+দাম বদলের পর: db

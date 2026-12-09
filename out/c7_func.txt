@@ -1,0 +1,12 @@
+                  QUERY PLAN                   
+-----------------------------------------------
+ Seq Scan on users
+   Filter: (email = 'user7@example.com'::text)
+(2 rows)
+
+                        QUERY PLAN                        
+----------------------------------------------------------
+ Index Scan using users_email_lower_uq on users
+   Index Cond: (lower(email) = 'user7@example.com'::text)
+(2 rows)
+
